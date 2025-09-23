@@ -1,0 +1,8 @@
+# Ignorar la carpeta de dependencias
+node_modules/
+
+# Ignorar archivos de log
+npm-debug.log
+
+# Ignorar el lockfile opcional si quieres
+# package-lock.json

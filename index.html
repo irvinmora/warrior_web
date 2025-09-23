@@ -157,7 +157,20 @@
     </main>
 
     <!-- ===== ADMIN: Login & Dashboard ===== -->
-    <div id="admin" class="container mt-4 d-none"></div>
+    <div id="admin" class="container mt-4 d-none">
+        <!-- Admin panel content here -->
+        <div class="admin-panel">
+            <h4>Subir imagen de producto</h4>
+            <form id="uploadForm" enctype="multipart/form-data">
+                <div class="mb-3">
+                    <label for="productImage" class="form-label">Seleccionar imagen</label>
+                    <input type="file" id="productImage" name="image" class="form-control" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Subir imagen</button>
+            </form>
+            <div id="uploadStatus" class="mt-3"></div>
+        </div>
+    </div>
 
     <!-- ===== Floating WhatsApp button ===== -->
     <a class="wa-btn" id="waFloat" href="https://wa.me/593995392054?text=Hola%20Warrior%20Fitness%20Club"

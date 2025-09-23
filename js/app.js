@@ -1092,3 +1092,30 @@ document.querySelectorAll('#heroCarousel .carousel-item').forEach(item => {
 });
 
 /* ===== Fin del script ===== */
+
+
+document.getElementById('uploadForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+
+  const formData = new FormData();
+  const fileInput = document.getElementById('productImage');
+  formData.append('image', fileInput.files[0]);
+
+  try {
+    const response = await fetch('http://localhost:3000/upload', {
+      method: 'POST',
+      body: formData,
+    });
+
+    const result = await response.json();
+    if (response.ok) {
+      document.getElementById('uploadStatus').innerHTML = `<p class="text-success">${result.message}</p>`;
+      console.log('Imagen subida:', result.filePath);
+    } else {
+      document.getElementById('uploadStatus').innerHTML = `<p class="text-danger">Error al subir la imagen.</p>`;
+    }
+  } catch (error) {
+    console.error('Error:', error);
+    document.getElementById('uploadStatus').innerHTML = `<p class="text-danger">Error al subir la imagen.</p>`;
+  }
+});
