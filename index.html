@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Warrior Fitness Club - Tienda</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-transparent py-3">
+        <div class="container">
+            <a class="navbar-brand" href="#">Warrior Fitness Club<small class="text-muted"></small></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#home"><strong>Inicio</strong></a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about-contact"
+                            onclick="scrollToSection(event, 'about-contact')"><strong>Contacto</strong></a></li>
+                    <li class="nav-item"><a class="nav-link" href="acerca.html" target="_blank"><strong>Acerca de
+                                Nosotros</strong></a>
+
+                    </li>
+
+                    <!-- Categorías dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown"><strong>Categorías</strong></a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item cate-link" href="#" data-cate="Todas">Todas</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item cate-link" href="#" data-cate="Proteínas">Proteínas</a></li>
+                            <li><a class="dropdown-item cate-link" href="#" data-cate="Proteínas Whey">Proteínas
+                                    Whey</a></li>
+                            <li><a class="dropdown-item cate-link" href="#" data-cate="Proteínas Vegetales">Proteínas
+                                    Vegetales</a></li>
+                            <li><a class="dropdown-item cate-link" href="#" data-cate="Creatinas">Creatinas</a></li>
+                            <li><a class="dropdown-item cate-link" href="#" data-cate="L-Carnitina">L-Carnitina</a></li>
+                            <li><a class="dropdown-item cate-link" href="#" data-cate="Vitaminas">Vitaminas</a></li>
+                            <li><a class="dropdown-item cate-link" href="#" data-cate="Aminoácidos">Aminoácidos</a></li>
+                            <li><a class="dropdown-item cate-link" href="#" data-cate="Accesorios">Accesorios</a></li>
+                            <li><a class="dropdown-item cate-link" href="#" data-cate="quemadores de grasa">quemadores
+                                    de grasa</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- social icons -->
+                    <li class="nav-item ms-3 d-flex align-items-center">
+                        <a class="nav-link" href="https://facebook.com" target="_blank" title="Facebook">
+                            <i class="bi bi-facebook" style="color: #1877F2; font-size: 2rem;"></i>
+                            <!-- Azul para Facebook -->
+                        </a>
+                        <a class="nav-link" href="https://wa.me/593995392054?text=Hola%20Warrior%20Fitness%20Club"
+                            target="_blank" title="WhatsApp">
+                            <i class="bi bi-whatsapp" style="color: #25D366; font-size: 2rem;"></i>
+                            <!-- Verde para WhatsApp -->
+                        </a>
+                        <a class="nav-link" href="https://instagram.com" target="_blank" title="Instagram">
+                            <i class="bi bi-instagram"
+                                style="background: radial-gradient(circle at 30% 107%, #fdf497, #fd5949, #d6249f, #285AEB); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size: 2rem;"></i>
+                            <!-- Gradiente para Instagram -->
+                        </a>
+                        <a href="https://www.tiktok.com/@warriorfitec" target="_blank" title="TikTok" class="me-3">
+                            <i class="bi bi-music-note-beamed social-icon" style="font-size: 1.8rem; color: #000;"></i>
+                        </a>
+                        <a class="nav-link" href="mailto:ventas@warriorfitness.com" title="Email">
+                            <i class="bi bi-envelope" style="color: #DB4437; font-size: 2rem;"></i>
+                            <!-- Rojo para Gmail -->
+                        </a>
+                    </li>
+
+                    <!-- login link -->
+                    <li class="nav-item ms-2">
+                        <a id="link-login" class="btn btn-outline-light btn-sm" href="#admin-login"
+                            target="_blank">Panel</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main id="home" class="container mt-4">
+
+        <!-- ===== Carousel / Banner Slider (6 images) ===== -->
+        <div id="heroCarousel" class="carousel slide mb-4" data-bs-ride="carousel" data-bs-interval="1500">
+            <div class="carousel-inner rounded-3 overflow-hidden">
+                <div class="carousel-item active" style="background-image:url('img/banner_1.png')">
+                    <div class="carousel-caption d-none d-md-block text-start"></div>
+                </div>
+                <div class="carousel-item" style="background-image:url('img/banner_2.png')">
+                    <div class="carousel-caption d-none d-md-block text-start"></div>
+                </div>
+                <div class="carousel-item" style="background-image:url('img/banner_3.png')">
+                    <div class="carousel-caption d-none d-md-block text-start"></div>
+                </div>
+                <div class="carousel-item" style="background-image:url('img/banner_4.png')">
+                    <div class="carousel-caption d-none d-md-block text-start"></div>
+                </div>
+                <div class="carousel-item" style="background-image:url('img/banner_5.png')">
+                    <div class="carousel-caption d-none d-md-block text-start"></div>
+                </div>
+                <div class="carousel-item" style="background-image:url('img/banner_6.png')">
+                    <div class="carousel-caption d-none d-md-block text-start"></div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <!-- ===== Search + Filter bar ===== -->
+        <div class="d-flex gap-2 mb-3 align-items-center">
+            <input id="searchInput" type="search" class="form-control form-control-lg"
+                placeholder="Buscar productos...">
+            <select id="categorySelect" class="form-select form-select-lg w-auto">
+                <option value="Todas">Todas las categorías</option>
+                <option>Proteínas</option>
+                <option>Proteínas Whey</option>
+                <option>Proteínas Vegetales</option>
+                <option>Creatinas</option>
+                <option>L-Carnitina</option>
+                <option>Vitaminas</option>
+                <option>Aminoácidos</option>
+                <option>Accesorios</option>
+                <option>quemadores de grasa</option>
+            </select>
+            <button class="btn btn-outline-light" id="btn-reset-filters">Limpiar</button>
+        </div>
+
+        <!-- ===== Product Grid (18 items ejemplo) ===== -->
+        <section id="productGrid" class="d-flex flex-wrap g-3"></section>
+
+        <!-- ===== Empty / no results message ===== -->
+        <div id="noResults" class="text-center mt-4 d-none">
+            <h5>No se encontraron productos con esos criterios.</h5>
+        </div>
+
+    </main>
+
+    <!-- ===== ADMIN: Login & Dashboard ===== -->
+    <div id="admin" class="container mt-4 d-none"></div>
+
+    <!-- ===== Floating WhatsApp button ===== -->
+    <a class="wa-btn" id="waFloat" href="https://wa.me/593995392054?text=Hola%20Warrior%20Fitness%20Club"
+        target="_blank" title="Chat WhatsApp">
+        <i class="bi bi-whatsapp" style="font-size:1.6rem;"></i>
+    </a>
+
+    <!-- ===== ACERCA DE NOSOTROS Y CONTACTO ===== -->
+    <section id="about-contact" class="py-5" style="background: linear-gradient(135deg, #e3f2fd, #fce4ec);">
+        <div class="container">
+            <div class="row g-4 align-items-stretch">
+                <div class="col-md-6">
+                    <div class="p-4 h-100"
+                        style="background: #ffffff; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                        <h2 class="mb-3" style="color: #ff6b6b;">Acerca de Nosotros</h2>
+                        <p style="font-size: 1.1rem; color: #333;">
+                            En <strong>Warrior Fitness Club</strong>, impulsamos tu rendimiento ofreciendo suplementos
+                            de calidad y asesoría personalizada para transformar tu entrenamiento. Nuestro compromiso es
+                            ayudarte a alcanzar tus metas con integridad y profesionalismo.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="p-4 h-100"
+                        style="background: #ffffff; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                        <h2 class="mb-3" style="color: #ff6b6b;">Contacto</h2>
+                        <p style="font-size: 1.1rem; color: #333;"><i class="bi bi-telephone-fill me-2"
+                                style="color: #25D366;"></i>+593995392054</p>
+                        <p style="font-size: 1.1rem; color: #333;"><i class="bi bi-envelope-fill me-2"
+                                style="color: #ff6b6b;"></i>ventas@warriorfitness.com</p>
+                        <p style="font-size: 1.1rem; color: #333;">
+                            <a href="https://www.google.com/maps/search/?api=1&query=By+Pass,+Babahoyo,+Ecuador"
+                                target="_blank" style="color: inherit;">
+                                <i class="bi bi-geo-alt-fill me-2" style="color: #1877F2;"></i>By Pass, Babahoyo,
+                                Ecuador
+                            </a>
+                        </p>
+                        <div class="mt-4 text-center">
+                            <a href="https://facebook.com" target="_blank" class="me-3" title="Facebook">
+                                <i class="bi bi-facebook social-icon" style="font-size: 1.8rem; color: #1877F2;"></i>
+                            </a>
+                            <a href="https://wa.me/593995392054" target="_blank" class="me-3" title="WhatsApp">
+                                <i class="bi bi-whatsapp social-icon" style="font-size: 1.8rem; color: #25D366;"></i>
+                            </a>
+                            <a href="https://instagram.com" target="_blank" class="me-3" title="Instagram">
+                                <i class="bi bi-instagram social-icon"
+                                    style="font-size: 1.8rem; background: radial-gradient(circle at 30% 107%, #fdf497, #fd5949, #d6249f, #285AEB); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
+                            </a>
+                            <a href="https://www.tiktok.com/@warriorfitec" target="_blank" title="TikTok" class="me-3">
+                                <i class="bi bi-music-note-beamed social-icon"
+                                    style="font-size: 1.8rem; color: #000;"></i>
+                            </a>
+                            <a href="mailto:ventas@warriorfitness.com" title="Enviar correo">
+                                <i class="bi bi-envelope social-icon" style="font-size: 1.8rem; color: #DB4437;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="py-3 bg-dark text-white">
+        <div class="container text-center">
+            <small>© <span id="year"></span> Warrior Fitness Club. Todos los derechos reservados.</small>
+        </div>
+    </footer>
+
+    <!-- ===== TEMPLATES / MODALS ===== -->
+    <div class="modal fade" id="productModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content bg-dark text-light">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="pModalTitle">Producto</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="pModalBody"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+
+    <!-- Smooth scroll script -->
+    <script>
+        function scrollToSection(event, id) {
+            event.preventDefault();
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+
+</html>

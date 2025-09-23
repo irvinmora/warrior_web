@@ -1,0 +1,663 @@
+/* ===== General styles ===== */
+:root {
+    --accent: #ff6b6b;
+    --muted: #6c757d;
+    --card-bg: #ffffff;
+    --glass: rgba(255, 255, 255, 0.9);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #ffffff;
+    color: #000000;
+    min-height: 100vh;
+    padding-bottom: 120px;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ===== Navbar ===== */
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #000000 !important;
+    font-size: 1.2rem;
+}
+
+.nav-link {
+    color: #000000 !important;
+    padding: 0.5rem 1rem !important;
+}
+
+.dropdown-menu {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.navbar-toggler {
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 0.25rem 0.5rem;
+    font-size: 1.1rem;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(0, 0, 0, 0.8)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* ===== Banner carousel ===== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    color: #ff6b6b;
+    font-weight: 600;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.header p {
+    color: #555;
+    font-size: 1.2rem;
+}
+
+.carousel-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+/* Ajustes para el carrusel */
+.carousel {
+    max-width: 100%;
+    /* Asegura que el carrusel no sea más ancho que su contenedor */
+    width: 100%;
+    overflow: hidden;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    height: 500px;
+    /* Reduce la altura para que se ajuste mejor */
+}
+
+.carousel-inner,
+.carousel-item {
+    height: 100%;
+}
+
+.carousel-item {
+    position: relative;
+    /* Añade posición relativa para el posicionamiento absoluto de la imagen */
+}
+
+.carousel-item img {
+    object-fit: contain;
+    /* Cambia a "contain" para que la imagen se ajuste completamente */
+    object-position: center;
+    /* Centra la imagen */
+    max-height: 100%;
+    /* La altura máxima de la imagen es el 100% del contenedor */
+    max-width: 100%;
+    /* El ancho máximo de la imagen es el 100% del contenedor */
+    width: auto;
+    /* Ancho automático para mantener la proporción */
+    height: auto;
+    /* Altura automática para mantener la proporción */
+    position: absolute;
+    /* Posiciona la imagen absolutamente dentro del contenedor */
+    top: 50%;
+    /* Centra verticalmente */
+    left: 50%;
+    /* Centra horizontalmente */
+    transform: translate(-50%, -50%);
+    /* Ajusta el centrado */
+}
+
+/* Asegurar que todas las imágenes estén centradas */
+.carousel-item:nth-child(1) img {
+    object-position: center;
+    /* Ajuste para la primera imagen */
+}
+
+.carousel-item:nth-child(2) img {
+    object-position: center;
+    /* Ajuste para la segunda imagen */
+}
+
+.carousel-item:nth-child(3) img {
+    object-position: center;
+    /* Ajuste para la tercera imagen */
+}
+
+.carousel-caption {
+
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 40%;
+    margin: 0 auto;
+    bottom: 30px;
+}
+
+.carousel-caption h3 {
+    color: #ff6b6b;
+    font-weight: 700;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+}
+
+.content {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    margin-top: 30px;
+}
+
+.content h2 {
+    color: #ff6b6b;
+    margin-bottom: 20px;
+}
+
+.btn-warrior {
+    background: #ff6b6b;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: none;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn-warrior:hover {
+    background: #ff5252;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.feature {
+    text-align: center;
+    width: 200px;
+    margin: 15px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.feature i {
+    font-size: 2.5rem;
+    color: #ff6b6b;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .carousel {
+        height: 300px;
+        /* Reduce aún más la altura en pantallas pequeñas */
+    }
+
+    .carousel-caption {
+        padding: 10px;
+        bottom: 15px;
+    }
+
+    .carousel-caption h3 {
+        font-size: 1.2rem;
+    }
+
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+}
+
+/* Prevenir repetición de imágenes de fondo si se usaran */
+.carousel-item {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+/* ===== Product grid ===== */
+.products-container {
+    padding: 0 10px;
+}
+
+/* ===== CABIAR EL TAMAÑO DE LAS IMAGENES DE LOS PRODUCTOS  ===== */
+.product-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 14px;
+    color: #000000;
+    transition: transform .18s ease, box-shadow .18s ease;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+    width: 70%;
+    max-width: 70%;
+    height: 95%;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.product-img-container {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.product-img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.product-title {
+    height: 40px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.product-description {
+    flex-grow: 1;
+    margin-bottom: 15px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+}
+
+.price {
+    font-weight: 700;
+    color: var(--accent);
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.stars i {
+    color: #ffc107;
+    font-size: 0.9rem;
+}
+
+/* ===== WhatsApp floating button ===== */
+.wa-btn {
+    position: fixed;
+    right: 18px;
+    bottom: 80px;
+    z-index: 9999;
+    background: #25D366;
+    color: #fff;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: transform .12s;
+    font-size: 1.5rem;
+}
+
+.wa-btn:hover {
+    transform: scale(1.06);
+}
+
+/* ===== Footer ===== */
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background: #f8f9fa;
+    color: #000000;
+    padding: 12px 10px;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    z-index: 1000;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footer-content .social-links {
+    display: flex;
+    gap: 15px;
+}
+
+/* ===== Admin panel styles ===== */
+.admin-panel {
+    background: #fdfdfd;
+    border-radius: 12px;
+    padding: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    color: #000000;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Inputs y labels del panel */
+.admin-panel h5,
+.admin-panel label,
+.admin-panel input,
+.admin-panel select,
+.admin-panel textarea,
+.admin-panel .form-label {
+    color: #000000 !important;
+}
+
+/* Enlaces y botones en panel */
+.admin-panel a,
+.admin-panel .nav-link {
+    color: #000000 !important;
+}
+
+/* Botón cerrar sesión */
+.logout-btn {
+    color: #000000 !important;
+    font-weight: 600;
+}
+
+.logout-btn.btn {
+    background-color: #f8f9fa;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.logout-btn.btn:hover {
+    background-color: #e9ecef;
+    color: #000000 !important;
+}
+
+/* Navbar clara en el panel admin */
+.navbar-admin {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Responsive grid columns ===== */
+.row {
+    margin-left: -10px;
+    margin-right: -10px;
+}
+
+.prod-col {
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-bottom: 20px;
+    display: flex;
+}
+
+@media (min-width: 992px) {
+    .prod-col {
+        flex: 0 0 33.3333%;
+        max-width: 33.3333%;
+    }
+
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .prod-col {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+
+    .carousel-item {
+        height: 45vh;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .prod-col {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .carousel-item {
+        height: 30vh;
+        min-height: 200px;
+    }
+
+    .navbar-nav {
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    .dropdown-menu {
+        text-align: center;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .footer-content .social-links {
+        justify-content: center;
+    }
+}
+
+/* ===== Utilities ===== */
+.muted {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.badge-cat {
+    background: rgba(0, 0, 0, 0.06);
+    color: #000000;
+    border-radius: 8px;
+    padding: 4px 8px;
+    font-size: 0.8rem;
+}
+
+/* ===== Redes sociales ===== */
+.icon-facebook {
+    color: #1877F2;
+}
+
+.icon-instagram {
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.icon-whatsapp {
+    color: #25D366;
+}
+
+.icon-twitter {
+    color: #1DA1F2;
+}
+
+.icon-youtube {
+    color: #FF0000;
+}
+
+/* Asegurar que los botones "Registrar usuario" y "Cerrar sesión" sean siempre visibles */
+#showRegisterBtn,
+#btn-logout {
+    opacity: 1 !important;
+    visibility: visible !important;
+    display: inline-block !important;
+    background-color: #285AEB !important;
+    color: white !important;
+    border: 1px solid #000 !important;
+    margin: 5px;
+    white-space: nowrap;
+}
+
+/* Asegurar que los botones "Registrar usuario" y "Cerrar sesión" sean siempre visibles */
+#showRegisterBtn,
+#btn-logout {
+    opacity: 1 !important;
+    visibility: visible !important;
+    display: inline-block !important;
+    background-color: #285AEB !important;
+    color: white !important;
+    border: 1px solid #000 !important;
+    margin: 5px;
+    white-space: nowrap;
+}
+
+/* Mejoras para el menú hamburguesa */
+.navbar-collapse {
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+/* Asegurar que el contenido no se desborde */
+.container,
+.container-fluid {
+    padding-left: 15px;
+    padding-right: 15px;
+    max-width: 95%;
+    overflow: hidden;
+}
+
+/* Ajustes generales para dispositivos móviles */
+
+@media (max-width: 767.98px) {
+    @media (max-width: 575px) {
+
+        .product-title,
+        .price {
+            font-size: 0.9rem;
+        }
+
+        .btn {
+            padding: 0.25rem 0.5rem;
+            font-size: 0.8rem;
+        }
+
+        .navbar-brand {
+            font-size: 1.1rem;
+        }
+
+        /* Reduce los espacios laterales en el contenedor principal */
+        .container {
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+
+        /* En el grid de productos, cada columna ocupa el 100% */
+        .prod-col {
+            flex: 0 0 100%;
+            max-width: 100%;
+        }
+
+        /* Asegura que la navbar se distribuya correctamente */
+        .navbar-collapse {
+            text-align: center;
+        }
+
+        /* Opcional: reduce el tamaño de textos y botones si fuera necesario */
+        .product-card,
+        .admin-panel {
+            font-size: 0.9rem;
+        }
+    }
+
+    /* Asegurar que las imágenes del carousel se adapten bien */
+    .carousel-item {
+        background-size: cover !important;
+        background-position: center !important;
+    }
+
+    /* Asegurar que los elementos del menú del encabezado no se estiren fuera de la pantalla */
+    .navbar-nav {
+        flex-wrap: wrap;
+    }
+
+
+}
+
+/* Ajustes para la barra de búsqueda en dispositivos móviles */
+@media (max-width: 767.98px) {
+    .d-flex.gap-2.mb-3.align-items-center {
+        flex-direction: column;
+        /* Apila los elementos verticalmente */
+        gap: 10px;
+        /* Espacio entre los elementos */
+    }
+
+    #searchInput {
+        width: 100%;
+        /* Asegura que el input ocupe todo el ancho disponible */
+    }
+
+    #categorySelect {
+        width: 100%;
+        /* Asegura que el select ocupe todo el ancho disponible */
+    }
+
+    #btn-reset-filters {
+        width: 100%;
+        /* Asegura que el botón ocupe todo el ancho disponible */
+    }
+}
+
+/* Ajustes para los banners en dispositivos móviles */
+@media (max-width: 767.98px) {
+    .carousel {
+        height: auto;
+        /* Permite que el carrusel se ajuste automáticamente */
+    }
+
+    .carousel-item {
+        height: auto;
+        /* Ajusta la altura de cada elemento del carrusel */
+        background-size: contain;
+        /* Asegura que la imagen se ajuste completamente */
+        background-position: center;
+        /* Centra la imagen */
+        background-repeat: no-repeat;
+        /* Evita que la imagen se repita */
+    }
+
+    .carousel-inner {
+        height: auto;
+        /* Ajusta la altura del contenedor del carrusel */
+    }
+}
